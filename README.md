@@ -2,8 +2,6 @@
 
 This folder contains Java examples organized by the questions present in `264-974.docx`.
 
-Question 4 is not present in the document, so no Q4 files could be created.
-
 ## Structure
 
 - `Q1/YouthParticipantCorrect.java`

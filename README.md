@@ -1,6 +1,6 @@
 # 264-974 Java Exam Codes
 
-This folder contains Java examples organized by the questions present in `264-974.docx`.
+This folder contains Java codes organized by the questions present in `264-974.docx`.
 
 ## Structure
 
